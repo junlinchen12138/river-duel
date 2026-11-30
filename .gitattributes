@@ -1,0 +1,4 @@
+# Preserve the exact bytes of the verified standalone release on every platform.
+index.html -text
+*.md text eol=lf
+*.cjs text eol=lf
